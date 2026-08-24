@@ -34,15 +34,6 @@
 **[Skin Lesion Classification in Dynamic Thermal Infrared Images](https://github.com/CaueGrassi7/skin-lesion-thermal-cnn)** — my B.Sc. thesis (2026).
 A reproducible ML pipeline (PyTorch, ResNet18 transfer learning, SVM/Random Forest) studying whether thermal dynamics can distinguish benign from malignant skin lesions, with patient-level cross-validation and rigorous statistical evaluation.
 
-### 📊 GitHub Stats
-
-<div align="center">
-
-![Cauê's GitHub stats](https://github-readme-stats.vercel.app/api?username=CaueGrassi7&show_icons=true&theme=tokyonight&hide_border=true)
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=CaueGrassi7&layout=compact&theme=tokyonight&hide_border=true)
-
-</div>
-
 ### 📫 Connect
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/caue-grassi/)
