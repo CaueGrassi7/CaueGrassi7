@@ -1,36 +1,31 @@
-# Caue Grassi
+<div align="center">
 
-**Full Stack Developer** · Java, Python & React
+<img src="assets/hero.svg" width="100%" alt="Caue Grassi, Full Stack Developer: web, mobile and applied machine learning">
 
-I build web and mobile applications, from REST APIs in Spring Boot and FastAPI to interfaces in React, Next.js and React Native. I hold a B.Sc. in Computer Science from the Federal University of Uberlândia (UFU, 2026), where my thesis applied machine learning to medical imaging.
+<br>
 
-Based in Brazil (UTC−3) and open to remote, international teams.
+I build and ship production software end to end, from REST APIs in Spring Boot and FastAPI to web and mobile interfaces in React, Next.js and React Native.<br>
+B.Sc. in Computer Science, UFU (2026). Based in Brazil (UTC−3), open to remote, international teams.
 
-[LinkedIn](https://www.linkedin.com/in/caue-grassi/) · [Email](mailto:cauegrassi7@gmail.com)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-14130f?style=for-the-badge)](https://www.linkedin.com/in/caue-grassi/)
+[![Email](https://img.shields.io/badge/Email-f7b200?style=for-the-badge)](mailto:cauegrassi7@gmail.com)
+[![Thesis](https://img.shields.io/badge/Thesis-14130f?style=for-the-badge)](https://repositorio.ufu.br/handle/123456789/49570)
+
+## Experience
+
+<img src="assets/experience.svg" width="100%" alt="Full Stack Developer at Gward, April 2026 to present: React Native, React, Next.js and Supabase. Full Stack Developer at Valoriza Agro, September 2025 to present: Python, FastAPI, Next.js and React Native. Back-End Developer at IF Goiano, CNPq scholarship, September 2024 to August 2025: Java, Spring Boot, PostgreSQL and Docker.">
 
 ## Featured projects
 
-**[Skin Lesion Classification in Thermal Imaging](https://github.com/CaueGrassi7/skin-lesion-thermal-cnn)** · [Thesis](https://repositorio.ufu.br/handle/123456789/49570)<br>
-Reproducible ML pipeline that studies whether thermal dynamics can distinguish benign from malignant skin lesions, using biopsy-confirmed labels, patient-level cross-validation and bootstrap confidence intervals.<br>
-`Python` `PyTorch` `ResNet18` `SVM` `Random Forest`
-
-**[LeafLens AI](https://github.com/CaueGrassi7/leaflens-ai)**<br>
-Web application that detects plant diseases across multiple species with a single model, and filters out low-confidence predictions.<br>
-`FastAPI` `Next.js` `TensorFlow` `Docker`
-
-**[Smart Crop Prediction](https://github.com/CaueGrassi7/smart-crop-prediction)**<br>
-Web application that recommends one of 22 crops from soil and climate data, served through a REST API.<br>
-`FastAPI` `Next.js` `scikit-learn` `Docker`
-
-**[VRPTW-GA](https://github.com/CaueGrassi7/ga-vrptw)**<br>
-Genetic algorithm for vehicle routing with time windows, based on Potvin & Bengio (1996), with seeded experiments on the Solomon benchmark.<br>
-`Python` `Optimization`
+<a href="https://mizukage.com.br"><img src="assets/mizukage.svg" width="400" alt="Mizukage Koi Manager: multi-tenant koi farm management system, live in production. Next.js, React Native, Supabase."></a>
+<img src="assets/cifria.svg" width="400" alt="Cífria: personal finance SaaS, in development, with AI-assisted transaction categorization. React Native, FastAPI, PostgreSQL.">
+<a href="https://github.com/CaueGrassi7/skin-lesion-thermal-cnn"><img src="assets/skin-lesion.svg" width="400" alt="Skin Lesion Classification: B.Sc. thesis on whether thermal dynamics can separate benign from malignant lesions. PyTorch, ResNet18, SVM."></a>
+<a href="https://github.com/CaueGrassi7/leaflens-ai"><img src="assets/leaflens.svg" width="400" alt="LeafLens AI: detects plant diseases across multiple species with a single model. FastAPI, Next.js, TensorFlow."></a>
+<a href="https://github.com/CaueGrassi7/smart-crop-prediction"><img src="assets/smart-crop.svg" width="400" alt="Smart Crop Prediction: recommends one of 22 crops from soil and climate data. FastAPI, Next.js, scikit-learn."></a>
+<a href="https://github.com/CaueGrassi7/ga-vrptw"><img src="assets/vrptw.svg" width="400" alt="VRPTW-GA: genetic algorithm for vehicle routing with time windows, on Solomon benchmarks. Python."></a>
 
 ## Tech stack
 
-| Area | Technologies |
-| :--- | :--- |
-| **Backend** | Java, Spring Boot, Python, FastAPI |
-| **Web and mobile** | TypeScript, React, Next.js, React Native |
-| **Data and infrastructure** | PostgreSQL, Supabase, Docker, Git |
-| **Machine learning** | PyTorch, TensorFlow, scikit-learn |
+<img src="assets/stack.svg" width="100%" alt="Backend: Java, Spring Boot, Python, FastAPI. Web and mobile: TypeScript, React, Next.js, React Native. Data and infrastructure: PostgreSQL, Supabase, Docker, Git. Machine learning: PyTorch, TensorFlow, scikit-learn.">
+
+</div>
